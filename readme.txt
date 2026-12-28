@@ -2,9 +2,9 @@
 Contributors: pratiklondhe
 Tags: 3d, glb, stl, 3d viewer, augmented reality
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -104,6 +104,9 @@ Bundled libraries, unchanged from their releases:
 4. 3D models in the Media Library, with posters as thumbnails.
 
 == Changelog ==
+
+= 1.0.1 =
+* Update Tested up to header for WordPress 7.2 compatibility.
 
 = 1.0.0 =
 * First version.

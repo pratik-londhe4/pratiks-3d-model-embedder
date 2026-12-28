@@ -3,7 +3,7 @@
  * Plugin Name:       Pratiks 3D Model Embedder
  * Plugin URI:        https://wordpress.org/plugins/pratiks-3d-model-embedder/
  * Description:       Upload GLB, glTF, USDZ, STL and OBJ files and show them as interactive 3D models with a block.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Pratik Londhe
@@ -19,7 +19,7 @@ namespace PratikLondhe\Embed3DModels;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION     = '1.0.0';
+const VERSION     = '1.0.1';
 const PLUGIN_FILE = __FILE__;
 
 // PSR-4: PratikLondhe\Embed3DModels\Foo\Bar lives in src/Foo/Bar.php.
